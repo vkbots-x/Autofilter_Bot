@@ -44,7 +44,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', '')
 # Keep-Alive URL
 KEEP_ALIVE_URL = environ.get("KEEP_ALIVE_URL", "")  # <-- Add this line
 #hyper link
-HYPER_MODE = bool(environ.get('HYPER_MODE', False))
+HYPER_MODE = is_enabled(environ.get('HYPER_MODE', 'false'), False)
 #request fsub
 REQUEST_FSUB_MODE = bool(environ.get('REQUEST_FSUB_MODE', True))
 RANDOM_FSUB = is_enabled(environ.get('RANDOM_FSUB', 'false'), False)
