@@ -1,0 +1,20 @@
+# Telegram client and crypto acceleration
+pyrotgfork==2.2.24.1
+tgcrypto==1.2.5
+
+# Web endpoint, metadata lookup, and system stats
+aiohttp==3.14.5
+beautifulsoup4==4.15.0
+psutil==7.2.2
+pytz==2026.6
+requests==2.34.2
+
+# IMDb metadata (import name: ayyo_db). Not on PyPI — its own PEP 503 index.
+--extra-index-url https://ayyo-db-docs.pages.dev/simple/
+ayyo-db>=3.0.0
+
+# MongoDB (including mongodb+srv) and the PostgreSQL alternative
+motor==3.7.1
+pymongo==4.20.1
+SQLAlchemy==2.0.51
+psycopg2-binary==2.9.10
